@@ -1,0 +1,1 @@
+var e=[`channelsFirst`,`channelsLast`],t=[`nearest`,`bilinear`],n=[`valid`,`same`,`causal`],r=[`max`,`avg`],i=[`sum`,`mul`,`concat`,`ave`],a=[`fanIn`,`fanOut`,`fanAvg`],o=[`normal`,`uniform`,`truncatedNormal`];export{t as a,e as i,a as n,n as o,i as r,r as s,o as t};
