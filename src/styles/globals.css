@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body { background:#eef3f2; color:#12302e; font-family:Verdana,sans-serif; }
+button, select { border:2px solid #12302e; border-radius:6px; padding:.5rem .9rem; background:#fff; }
+button:disabled { opacity:.4 }
+:focus-visible { outline:3px solid #c2410c; outline-offset:2px; }
+html.contrast body, html.contrast button, html.contrast input, html.contrast select, html.contrast textarea, html.contrast .bg-white { background:#000 !important; color:#ff0 !important; border-color:#ff0; }
